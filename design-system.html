@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Symbiotic7 Solutions - Design System</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Merriweather:wght@300;400;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --deep-trust-blue: #1A365D;
+            --innovation-teal: #00A896;
+            --premium-gold: #D69E2E;
+            --light-gray: #F7FAFC;
+            --medium-gray: #718096;
+            --dark-gray: #2D3748;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+
+        .serif-font {
+            font-family: 'Merriweather', serif;
+        }
+
+        .gradient-brand {
+            background: linear-gradient(135deg, #1A365D 0%, #00A896 100%);
+        }
+
+        .gradient-gold {
+            background: linear-gradient(135deg, #D69E2E 0%, #F6E05E 100%);
+        }
+
+        .shadow-elevation-1 {
+            box-shadow: 0 1px 3px rgba(0, 0, 0, 0.12), 0 1px 2px rgba(0, 0, 0, 0.24);
+        }
+
+        .shadow-elevation-2 {
+            box-shadow: 0 3px 6px rgba(0, 0, 0, 0.16), 0 3px 6px rgba(0, 0, 0, 0.23);
+        }
+
+        .shadow-elevation-3 {
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.19), 0 6px 6px rgba(0, 0, 0, 0.23);
+        }
+
+        .transition-all {
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        .hover-lift:hover {
+            transform: translateY(-4px);
+        }
+
+        .glass-effect {
+            background: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+        }
+
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .animate-fade-in-up {
+            animation: fadeInUp 0.8s ease-out;
+        }
+
+        .pattern-dots {
+            background-image: radial-gradient(circle, #00A896 1px, transparent 1px);
+            background-size: 20px 20px;
+        }
+    </style>
+</head>
+<body class="bg-gray-50">
+    <!-- Design System Overview -->
+    <div class="min-h-screen p-8">
+        <div class="max-w-7xl mx-auto">
+            <h1 class="text-4xl font-bold text-gray-900 mb-8">Symbiotic7 Solutions Design System</h1>
+
+            <!-- Color Palette -->
+            <section class="mb-12">
+                <h2 class="text-2xl font-semibold mb-6 text-gray-800">Brand Colors</h2>
+                <div class="grid grid-cols-2 md:grid-cols-4 gap-6">
+                    <div class="text-center">
+                        <div class="h-24 rounded-lg shadow-elevation-2" style="background-color: #1A365D;"></div>
+                        <p class="mt-2 font-medium">Deep Trust Blue</p>
+                        <p class="text-sm text-gray-600">#1A365D</p>
+                    </div>
+                    <div class="text-center">
+                        <div class="h-24 rounded-lg shadow-elevation-2" style="background-color: #00A896;"></div>
+                        <p class="mt-2 font-medium">Innovation Teal</p>
+                        <p class="text-sm text-gray-600">#00A896</p>
+                    </div>
+                    <div class="text-center">
+                        <div class="h-24 rounded-lg shadow-elevation-2" style="background-color: #D69E2E;"></div>
+                        <p class="mt-2 font-medium">Premium Gold</p>
+                        <p class="text-sm text-gray-600">#D69E2E</p>
+                    </div>
+                    <div class="text-center">
+                        <div class="h-24 rounded-lg shadow-elevation-2 bg-gray-100"></div>
+                        <p class="mt-2 font-medium">Light Gray</p>
+                        <p class="text-sm text-gray-600">#F7FAFC</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Typography -->
+            <section class="mb-12">
+                <h2 class="text-2xl font-semibold mb-6 text-gray-800">Typography Scale</h2>
+                <div class="space-y-4">
+                    <div class="border-l-4 border-blue-600 pl-4">
+                        <h1 class="text-5xl font-bold">Display - 36px/40px</h1>
+                        <p class="text-sm text-gray-600 mt-1">Hero headlines, major statements</p>
+                    </div>
+                    <div class="border-l-4 border-teal-600 pl-4">
+                        <h2 class="text-4xl font-bold">H1 - 30px/36px</h2>
+                        <p class="text-sm text-gray-600 mt-1">Page titles</p>
+                    </div>
+                    <div class="border-l-4 border-gold-600 pl-4">
+                        <h3 class="text-3xl font-bold">H2 - 24px/32px</h3>
+                        <p class="text-sm text-gray-600 mt-1">Section headers</p>
+                    </div>
+                    <div class="border-l-4 border-gray-400 pl-4">
+                        <h4 class="text-2xl font-bold">H3 - 20px/28px</h4>
+                        <p class="text-sm text-gray-600 mt-1">Card titles</p>
+                    </div>
+                    <div class="border-l-4 border-gray-300 pl-4">
+                        <p class="text-lg">Body - 16px/24px</p>
+                        <p class="text-sm text-gray-600 mt-1">Default text</p>
+                    </div>
+                    <div class="border-l-4 border-gray-200 pl-4">
+                        <p class="text-base">Small - 14px/20px</p>
+                        <p class="text-sm text-gray-600 mt-1">Secondary text</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Button Components -->
+            <section class="mb-12">
+                <h2 class="text-2xl font-semibold mb-6 text-gray-800">Button Components</h2>
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                    <div class="space-y-4">
+                        <h3 class="font-medium text-gray-700">Primary Buttons</h3>
+                        <button class="w-full px-6 py-3 bg-blue-900 text-white rounded-lg font-medium hover:bg-blue-800 transition-all hover-lift shadow-elevation-2">
+                            Get Started
+                        </button>
+                        <button class="w-full px-6 py-3 bg-teal-600 text-white rounded-lg font-medium hover:bg-teal-500 transition-all hover-lift shadow-elevation-2">
+                            Book Consultation
+                        </button>
+                    </div>
+                    <div class="space-y-4">
+                        <h3 class="font-medium text-gray-700">Secondary Buttons</h3>
+                        <button class="w-full px-6 py-3 border-2 border-blue-900 text-blue-900 rounded-lg font-medium hover:bg-blue-900 hover:text-white transition-all">
+                            Learn More
+                        </button>
+                        <button class="w-full px-6 py-3 border-2 border-teal-600 text-teal-600 rounded-lg font-medium hover:bg-teal-600 hover:text-white transition-all">
+                            View Portfolio
+                        </button>
+                    </div>
+                    <div class="space-y-4">
+                        <h3 class="font-medium text-gray-700">Accent Buttons</h3>
+                        <button class="w-full px-6 py-3 gradient-gold text-white rounded-lg font-medium hover:opacity-90 transition-all hover-lift shadow-elevation-2">
+                            Premium Service
+                        </button>
+                        <button class="w-full px-6 py-3 text-gray-700 border border-gray-300 rounded-lg font-medium hover:bg-gray-50 transition-all">
+                            Download PDF
+                        </button>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Card Components -->
+            <section class="mb-12">
+                <h2 class="text-2xl font-semibold mb-6 text-gray-800">Card Components</h2>
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                    <div class="bg-white rounded-xl shadow-elevation-2 p-6 hover-lift transition-all cursor-pointer">
+                        <div class="w-12 h-12 gradient-brand rounded-lg mb-4 flex items-center justify-center">
+                            <svg class="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9.663 17h4.673M12 3v1m6.364 1.636l-.707.707M21 12h-1M4 12H3m3.343-5.657l-.707-.707m2.828 9.9a5 5 0 117.072 0l-.548.547A3.374 3.374 0 0014 18.469V19a2 2 0 11-4 0v-.531c0-.895-.356-1.754-.988-2.386l-.548-.547z"></path>
+                            </svg>
+                        </div>
+                        <h3 class="text-xl font-semibold mb-2">Service Card</h3>
+                        <p class="text-gray-600 mb-4">Professional service offering with clear value proposition.</p>
+                        <div class="flex items-center text-teal-600 font-medium">
+                            Learn More
+                            <svg class="w-4 h-4 ml-1" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path>
+                            </svg>
+                        </div>
+                    </div>
+
+                    <div class="bg-white rounded-xl shadow-elevation-3 p-6 border-t-4 border-teal-600">
+                        <div class="flex items-center mb-4">
+                            <div class="w-10 h-10 bg-teal-100 rounded-full flex items-center justify-center mr-3">
+                                <span class="text-teal-600 font-bold">15</span>
+                            </div>
+                            <span class="text-sm font-medium text-gray-500">Years Experience</span>
+                        </div>
+                        <h3 class="text-xl font-semibold mb-2">Trust Card</h3>
+                        <p class="text-gray-600">Building confidence through proven expertise and results.</p>
+                    </div>
+
+                    <div class="bg-gradient-to-br from-blue-900 to-teal-600 rounded-xl shadow-elevation-3 p-6 text-white">
+                        <div class="text-3xl font-bold mb-2">95%</div>
+                        <h3 class="text-lg font-semibold mb-2">Success Rate</h3>
+                        <p class="text-blue-100">Client satisfaction guaranteed through proven methodologies.</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Form Components -->
+            <section class="mb-12">
+                <h2 class="text-2xl font-semibold mb-6 text-gray-800">Form Components</h2>
+                <div class="bg-white rounded-xl shadow-elevation-2 p-8">
+                    <form class="space-y-6">
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                            <div>
+                                <label class="block text-sm font-medium text-gray-700 mb-2">First Name</label>
+                                <input type="text" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-teal-600 focus:border-transparent transition-all" placeholder="John">
+                            </div>
+                            <div>
+                                <label class="block text-sm font-medium text-gray-700 mb-2">Last Name</label>
+                                <input type="text" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-teal-600 focus:border-transparent transition-all" placeholder="Doe">
+                            </div>
+                        </div>
+                        <div>
+                            <label class="block text-sm font-medium text-gray-700 mb-2">Email Address</label>
+                            <input type="email" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-teal-600 focus:border-transparent transition-all" placeholder="john@example.com">
+                        </div>
+                        <div>
+                            <label class="block text-sm font-medium text-gray-700 mb-2">Project Description</label>
+                            <textarea class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-teal-600 focus:border-transparent transition-all" rows="4" placeholder="Tell us about your project..."></textarea>
+                        </div>
+                        <div>
+                            <label class="block text-sm font-medium text-gray-700 mb-2">Budget Range</label>
+                            <select class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-teal-600 focus:border-transparent transition-all">
+                                <option>Select budget range</option>
+                                <option>$10,000 - $25,000</option>
+                                <option>$25,000 - $50,000</option>
+                                <option>$50,000 - $100,000</option>
+                                <option>$100,000+</option>
+                            </select>
+                        </div>
+                        <button type="submit" class="w-full px-6 py-3 gradient-brand text-white rounded-lg font-medium hover:opacity-90 transition-all hover-lift shadow-elevation-2">
+                            Submit Consultation Request
+                        </button>
+                    </form>
+                </div>
+            </section>
+        </div>
+    </div>
+</body>
+</html>

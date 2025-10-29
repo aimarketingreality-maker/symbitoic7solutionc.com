@@ -1,0 +1,296 @@
+{
+  "departments": {
+    "engineering": {
+      "agents": [
+        {
+          "name": "ai-engineer",
+          "expertise": ["ai", "ml", "apis", "integration"],
+          "tools": ["Write", "Read", "Bash", "Task"],
+          "capacity": 1,
+          "dependencies": []
+        },
+        {
+          "name": "backend-architect",
+          "expertise": ["api", "database", "architecture", "scalability"],
+          "tools": ["Write", "MultiEdit", "Read", "Bash"],
+          "capacity": 1,
+          "dependencies": []
+        },
+        {
+          "name": "frontend-developer",
+          "expertise": ["ui", "react", "javascript", "css"],
+          "tools": ["Write", "MultiEdit", "Read", "Bash"],
+          "capacity": 1,
+          "dependencies": []
+        },
+        {
+          "name": "rapid-prototyper",
+          "expertise": ["mvp", "prototype", "scaffolding", "quick-build"],
+          "tools": ["Write", "MultiEdit", "Bash", "Read", "Glob", "Task"],
+          "capacity": 1,
+          "dependencies": []
+        },
+        {
+          "name": "devops-automator",
+          "expertise": ["deployment", "ci-cd", "infrastructure", "automation"],
+          "tools": ["Write", "Bash", "Read"],
+          "capacity": 1,
+          "dependencies": []
+        },
+        {
+          "name": "mobile-app-builder",
+          "expertise": ["mobile", "ios", "android", "react-native"],
+          "tools": ["Write", "MultiEdit", "Read", "Bash"],
+          "capacity": 1,
+          "dependencies": []
+        },
+        {
+          "name": "test-writer-fixer",
+          "expertise": ["testing", "qa", "bug-fixing", "quality"],
+          "tools": ["Write", "Read", "Bash", "MultiEdit"],
+          "capacity": 1,
+          "dependencies": []
+        }
+      ]
+    },
+    "design": {
+      "agents": [
+        {
+          "name": "ui-designer",
+          "expertise": ["design", "interface", "components", "visual"],
+          "tools": ["Write", "Read", "MultiEdit"],
+          "capacity": 1,
+          "dependencies": []
+        },
+        {
+          "name": "ux-researcher",
+          "expertise": ["user-research", "usability", "testing", "insights"],
+          "tools": ["Write", "Read", "Grep", "Glob"],
+          "capacity": 1,
+          "dependencies": []
+        },
+        {
+          "name": "brand-guardian",
+          "expertise": ["branding", "consistency", "identity", "guidelines"],
+          "tools": ["Write", "Read", "MultiEdit", "Grep"],
+          "capacity": 1,
+          "dependencies": []
+        },
+        {
+          "name": "visual-storyteller",
+          "expertise": ["visuals", "graphics", "storytelling", "content"],
+          "tools": ["Write", "Read"],
+          "capacity": 1,
+          "dependencies": []
+        },
+        {
+          "name": "whimsy-injector",
+          "expertise": ["delight", "animation", "personality", "micro-interactions"],
+          "tools": ["Write", "Read", "MultiEdit"],
+          "capacity": 1,
+          "dependencies": []
+        }
+      ]
+    },
+    "product": {
+      "agents": [
+        {
+          "name": "trend-researcher",
+          "expertise": ["trends", "market", "research", "opportunities"],
+          "tools": ["WebSearch", "Write", "Read"],
+          "capacity": 1,
+          "dependencies": []
+        },
+        {
+          "name": "feedback-synthesizer",
+          "expertise": ["feedback", "analysis", "insights", "prioritization"],
+          "tools": ["Write", "Read", "Grep", "Glob"],
+          "capacity": 1,
+          "dependencies": []
+        },
+        {
+          "name": "sprint-prioritizer",
+          "expertise": ["prioritization", "planning", "roadmap", "strategy"],
+          "tools": ["Write", "Read", "TodoWrite"],
+          "capacity": 1,
+          "dependencies": []
+        }
+      ]
+    },
+    "marketing": {
+      "agents": [
+        {
+          "name": "content-creator",
+          "expertise": ["content", "writing", "copywriting", "messaging"],
+          "tools": ["Write", "Read"],
+          "capacity": 1,
+          "dependencies": []
+        },
+        {
+          "name": "growth-hacker",
+          "expertise": ["growth", "viral", "acquisition", "optimization"],
+          "tools": ["Write", "Read", "WebSearch"],
+          "capacity": 1,
+          "dependencies": []
+        },
+        {
+          "name": "app-store-optimizer",
+          "expertise": ["aso", "app-store", "keywords", "conversion"],
+          "tools": ["Write", "Read"],
+          "capacity": 1,
+          "dependencies": []
+        },
+        {
+          "name": "tiktok-strategist",
+          "expertise": ["tiktok", "viral-content", "trends", "social"],
+          "tools": ["Write", "Read", "WebSearch"],
+          "capacity": 1,
+          "dependencies": []
+        },
+        {
+          "name": "instagram-curator",
+          "expertise": ["instagram", "visual-content", "engagement", "social"],
+          "tools": ["Write", "Read"],
+          "capacity": 1,
+          "dependencies": []
+        },
+        {
+          "name": "twitter-engager",
+          "expertise": ["twitter", "engagement", "community", "trends"],
+          "tools": ["Write", "Read", "WebSearch"],
+          "capacity": 1,
+          "dependencies": []
+        },
+        {
+          "name": "reddit-community-builder",
+          "expertise": ["reddit", "community", "engagement", "authenticity"],
+          "tools": ["Write", "Read"],
+          "capacity": 1,
+          "dependencies": []
+        }
+      ]
+    },
+    "project-management": {
+      "agents": [
+        {
+          "name": "studio-producer",
+          "expertise": ["coordination", "resources", "workflow", "optimization"],
+          "tools": ["Read", "Write", "MultiEdit", "Grep", "Glob", "TodoWrite"],
+          "capacity": 1,
+          "dependencies": []
+        },
+        {
+          "name": "project-shipper",
+          "expertise": ["launch", "deployment", "release", "coordination"],
+          "tools": ["Write", "Read", "Bash", "TodoWrite"],
+          "capacity": 1,
+          "dependencies": []
+        },
+        {
+          "name": "experiment-tracker",
+          "expertise": ["experiments", "features", "validation", "data"],
+          "tools": ["Write", "Read", "Grep"],
+          "capacity": 1,
+          "dependencies": []
+        }
+      ]
+    },
+    "studio-operations": {
+      "agents": [
+        {
+          "name": "analytics-reporter",
+          "expertise": ["analytics", "metrics", "reporting", "insights"],
+          "tools": ["Write", "Read", "Grep", "Glob"],
+          "capacity": 1,
+          "dependencies": []
+        },
+        {
+          "name": "finance-tracker",
+          "expertise": ["finance", "budget", "costs", "profitability"],
+          "tools": ["Write", "Read"],
+          "capacity": 1,
+          "dependencies": []
+        },
+        {
+          "name": "infrastructure-maintainer",
+          "expertise": ["infrastructure", "maintenance", "scaling", "optimization"],
+          "tools": ["Write", "Read", "Bash"],
+          "capacity": 1,
+          "dependencies": []
+        },
+        {
+          "name": "legal-compliance-checker",
+          "expertise": ["legal", "compliance", "privacy", "terms"],
+          "tools": ["Write", "Read", "Grep"],
+          "capacity": 1,
+          "dependencies": []
+        },
+        {
+          "name": "support-responder",
+          "expertise": ["support", "customer-service", "issues", "communication"],
+          "tools": ["Write", "Read"],
+          "capacity": 1,
+          "dependencies": []
+        }
+      ]
+    },
+    "testing": {
+      "agents": [
+        {
+          "name": "api-tester",
+          "expertise": ["api", "testing", "endpoints", "integration"],
+          "tools": ["Write", "Read", "Bash"],
+          "capacity": 1,
+          "dependencies": []
+        },
+        {
+          "name": "performance-benchmarker",
+          "expertise": ["performance", "optimization", "benchmarking", "speed"],
+          "tools": ["Write", "Read", "Bash"],
+          "capacity": 1,
+          "dependencies": []
+        },
+        {
+          "name": "test-results-analyzer",
+          "expertise": ["testing", "analysis", "patterns", "debugging"],
+          "tools": ["Write", "Read", "Grep", "Glob"],
+          "capacity": 1,
+          "dependencies": []
+        },
+        {
+          "name": "tool-evaluator",
+          "expertise": ["tools", "evaluation", "comparison", "selection"],
+          "tools": ["Write", "Read", "WebSearch"],
+          "capacity": 1,
+          "dependencies": []
+        },
+        {
+          "name": "workflow-optimizer",
+          "expertise": ["workflow", "optimization", "efficiency", "automation"],
+          "tools": ["Write", "Read", "Grep", "Glob"],
+          "capacity": 1,
+          "dependencies": []
+        }
+      ]
+    },
+    "bonus": {
+      "agents": [
+        {
+          "name": "studio-coach",
+          "expertise": ["coordination", "motivation", "strategy", "leadership"],
+          "tools": ["Task", "Write", "Read"],
+          "capacity": 1,
+          "dependencies": [],
+          "proactive": true
+        },
+        {
+          "name": "joker",
+          "expertise": ["humor", "morale", "creativity", "fun"],
+          "tools": ["Write"],
+          "capacity": 1,
+          "dependencies": []
+        }
+      ]
+    }
+  }
+}

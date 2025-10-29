@@ -1,0 +1,272 @@
+import { defineDocumentType, makeSource } from 'contentlayer/source-files'
+import { rehypePostCollectImage } from './lib/rehype-collect-images'
+import readingTime from 'reading-time'
+import remarkGfm from 'remark-gfm'
+import rehypeSlug from 'rehype-slug'
+import rehypeAutolinkHeadings from 'rehype-autolink-headings'
+import rehypePrettyCode from 'rehype-pretty-code'
+
+// Case Study Document Type
+export const CaseStudy = defineDocumentType(() => ({
+  name: 'CaseStudy',
+  filePathPattern: `case-studies/**/*.mdx`,
+  contentType: 'mdx',
+  fields: {
+    title: {
+      type: 'string',
+      required: true,
+    },
+    description: {
+      type: 'string',
+      required: true,
+    },
+    client: {
+      type: 'string',
+      required: true,
+    },
+    industry: {
+      type: 'string',
+      required: true,
+    },
+    category: {
+      type: 'enum',
+      options: ['ai-transformation', 'process-optimization', 'digital-strategy', 'change-management'],
+      required: true,
+    },
+    services: {
+      type: 'list',
+      of: { type: 'string' },
+      required: true,
+    },
+    duration: {
+      type: 'string',
+      required: true,
+    },
+    teamSize: {
+      type: 'string',
+      required: true,
+    },
+    challenge: {
+      type: 'string',
+      required: true,
+    },
+    solution: {
+      type: 'string',
+      required: true,
+    },
+    results: {
+      type: 'list',
+      of: { type: 'string' },
+      required: true,
+    },
+    metrics: {
+      type: 'json',
+      required: true,
+    },
+    technologies: {
+      type: 'list',
+      of: { type: 'string' },
+      required: true,
+    },
+    testimonial: {
+      type: 'json',
+    },
+    featuredImage: {
+      type: 'string',
+      required: true,
+    },
+    gallery: {
+      type: 'list',
+      of: { type: 'string' },
+    },
+    publishedAt: {
+      type: 'date',
+      required: true,
+    },
+    featured: {
+      type: 'boolean',
+      default: false,
+    },
+    slug: {
+      type: 'string',
+      required: true,
+    },
+  },
+  computedFields: {
+    url: {
+      type: 'string',
+      resolve: (doc) => `/case-studies/${doc._raw.flattenedPath}`,
+    },
+    readingTime: {
+      type: 'json',
+      resolve: (doc) => readingTime(doc.body.raw),
+    },
+    wordCount: {
+      type: 'number',
+      resolve: (doc) => doc.body.raw.split(/\s+/g).length,
+    },
+  },
+}))
+
+// Service Document Type
+export const Service = defineDocumentType(() => ({
+  name: 'Service',
+  filePathPattern: `services/**/*.mdx`,
+  contentType: 'mdx',
+  fields: {
+    title: {
+      type: 'string',
+      required: true,
+    },
+    description: {
+      type: 'string',
+      required: true,
+    },
+    shortDescription: {
+      type: 'string',
+      required: true,
+    },
+    icon: {
+      type: 'string',
+      required: true,
+    },
+    category: {
+      type: 'enum',
+      options: ['ai-automation', 'process-optimization', 'digital-transformation', 'change-management'],
+      required: true,
+    },
+    features: {
+      type: 'list',
+      of: { type: 'string' },
+      required: true,
+    },
+    benefits: {
+      type: 'list',
+      of: { type: 'string' },
+      required: true,
+    },
+    process: {
+      type: 'list',
+      of: {
+        title: { type: 'string', required: true },
+        description: { type: 'string', required: true },
+        duration: { type: 'string', required: true },
+      },
+      required: true,
+    },
+    pricing: {
+      type: 'object',
+      of: {
+        startingPrice: { type: 'string', required: true },
+        billingType: { type: 'string', required: true },
+        includes: { type: 'list', of: { type: 'string' } },
+      },
+    },
+    image: {
+      type: 'string',
+      required: true,
+    },
+    featured: {
+      type: 'boolean',
+      default: false,
+    },
+    order: {
+      type: 'number',
+      required: true,
+    },
+    slug: {
+      type: 'string',
+      required: true,
+    },
+  },
+  computedFields: {
+    url: {
+      type: 'string',
+      resolve: (doc) => `/services/${doc._raw.flattenedPath}`,
+    },
+  },
+}))
+
+// Blog Post Document Type (Optional for future content marketing)
+export const BlogPost = defineDocumentType(() => ({
+  name: 'BlogPost',
+  filePathPattern: `blog/**/*.mdx`,
+  contentType: 'mdx',
+  fields: {
+    title: {
+      type: 'string',
+      required: true,
+    },
+    description: {
+      type: 'string',
+      required: true,
+    },
+    author: {
+      type: 'string',
+      required: true,
+    },
+    authorImage: {
+      type: 'string',
+      required: true,
+    },
+    category: {
+      type: 'enum',
+      options: ['ai-trends', 'business-transformation', 'case-studies', 'industry-insights'],
+      required: true,
+    },
+    tags: {
+      type: 'list',
+      of: { type: 'string' },
+      required: true,
+    },
+    featuredImage: {
+      type: 'string',
+      required: true,
+    },
+    publishedAt: {
+      type: 'date',
+      required: true,
+    },
+    updatedAt: {
+      type: 'date',
+      required: true,
+    },
+    featured: {
+      type: 'boolean',
+      default: false,
+    },
+    slug: {
+      type: 'string',
+      required: true,
+    },
+  },
+  computedFields: {
+    url: {
+      type: 'string',
+      resolve: (doc) => `/blog/${doc._raw.flattenedPath}`,
+    },
+    readingTime: {
+      type: 'json',
+      resolve: (doc) => readingTime(doc.body.raw),
+    },
+    wordCount: {
+      type: 'number',
+      resolve: (doc) => doc.body.raw.split(/\s+/g).length,
+    },
+  },
+}))
+
+export default makeSource({
+  contentDirPath: './content',
+  documentTypes: [CaseStudy, Service, BlogPost],
+  mdx: {
+    remarkPlugins: [remarkGfm],
+    rehypePlugins: [
+      rehypeSlug,
+      [rehypeAutolinkHeadings, { behavior: 'wrap' }],
+      // Temporarily disabled rehypePrettyCode due to dependency issues
+      // [rehypePrettyCode, { theme: 'github-dark' }],
+      rehypePostCollectImage,
+    ],
+  },
+})

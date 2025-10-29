@@ -1,0 +1,744 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Symbiotic7 Solutions - 15 Years of AI Consulting Excellence</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Merriweather:wght@300;400;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --deep-trust-blue: #1A365D;
+            --innovation-teal: #00A896;
+            --premium-gold: #D69E2E;
+            --light-gray: #F7FAFC;
+            --medium-gray: #718096;
+            --dark-gray: #2D3748;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+
+        .serif-font {
+            font-family: 'Merriweather', serif;
+        }
+
+        .gradient-brand {
+            background: linear-gradient(135deg, #1A365D 0%, #00A896 100%);
+        }
+
+        .gradient-hero {
+            background: linear-gradient(135deg, #1A365D 0%, #00A896 50%, #1A365D 100%);
+        }
+
+        .gradient-gold {
+            background: linear-gradient(135deg, #D69E2E 0%, #F6E05E 100%);
+        }
+
+        .shadow-elevation-1 {
+            box-shadow: 0 1px 3px rgba(0, 0, 0, 0.12), 0 1px 2px rgba(0, 0, 0, 0.24);
+        }
+
+        .shadow-elevation-2 {
+            box-shadow: 0 3px 6px rgba(0, 0, 0, 0.16), 0 3px 6px rgba(0, 0, 0, 0.23);
+        }
+
+        .shadow-elevation-3 {
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.19), 0 6px 6px rgba(0, 0, 0, 0.23);
+        }
+
+        .transition-all {
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        .hover-lift:hover {
+            transform: translateY(-4px);
+        }
+
+        .glass-effect {
+            background: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+        }
+
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .animate-fade-in-up {
+            animation: fadeInUp 0.8s ease-out;
+        }
+
+        @keyframes float {
+            0%, 100% { transform: translateY(0px); }
+            50% { transform: translateY(-20px); }
+        }
+
+        .animate-float {
+            animation: float 6s ease-in-out infinite;
+        }
+
+        .pattern-dots {
+            background-image: radial-gradient(circle, rgba(0, 168, 150, 0.1) 1px, transparent 1px);
+            background-size: 20px 20px;
+        }
+
+        .text-gradient {
+            background: linear-gradient(135deg, #1A365D, #00A896);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+    </style>
+</head>
+<body class="bg-gray-50">
+    <!-- Navigation Header -->
+    <header class="fixed top-0 w-full bg-white shadow-elevation-1 z-50">
+        <nav class="container mx-auto px-6 py-4">
+            <div class="flex items-center justify-between">
+                <div class="flex items-center space-x-2">
+                    <!-- Logo Placeholder -->
+                    <div class="w-10 h-10 gradient-brand rounded-lg flex items-center justify-center">
+                        <span class="text-white font-bold text-xl">S7</span>
+                    </div>
+                    <span class="text-xl font-bold text-gray-900">Symbiotic7 Solutions</span>
+                </div>
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="#services" class="text-gray-700 hover:text-teal-600 transition-all">Services</a>
+                    <a href="#case-studies" class="text-gray-700 hover:text-teal-600 transition-all">Case Studies</a>
+                    <a href="#about" class="text-gray-700 hover:text-teal-600 transition-all">About</a>
+                    <a href="#contact" class="text-gray-700 hover:text-teal-600 transition-all">Contact</a>
+                    <button class="px-6 py-2 gradient-brand text-white rounded-lg font-medium hover:opacity-90 transition-all">
+                        Book Consultation
+                    </button>
+                </div>
+                <button class="md:hidden text-gray-700">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+                    </svg>
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="relative min-h-screen flex items-center justify-center gradient-hero pattern-dots pt-20">
+        <div class="absolute inset-0 bg-black opacity-10"></div>
+        <div class="container mx-auto px-6 relative z-10">
+            <div class="text-center text-white max-w-4xl mx-auto animate-fade-in-up">
+                <!-- Trust Badge -->
+                <div class="inline-flex items-center bg-white/20 glass-effect rounded-full px-6 py-3 mb-8">
+                    <div class="w-8 h-8 bg-yellow-400 rounded-full flex items-center justify-center mr-3">
+                        <span class="text-blue-900 font-bold text-sm">15</span>
+                    </div>
+                    <span class="font-medium">Years of Proven AI Consulting Excellence</span>
+                </div>
+
+                <!-- Main Headline -->
+                <h1 class="text-5xl md:text-6xl font-bold mb-6 leading-tight">
+                    Direct Access to<br>
+                    <span class="text-yellow-400">15 Years</span> of AI Expertise
+                </h1>
+
+                <!-- Sub-headline -->
+                <p class="text-xl md:text-2xl mb-8 text-blue-100 serif-font">
+                    Skip the marketplace uncertainty. Work directly with seasoned AI consultants who deliver measurable business results.
+                </p>
+
+                <!-- Value Proposition -->
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-12">
+                    <div class="bg-white/10 glass-effect rounded-lg p-6">
+                        <div class="text-3xl font-bold text-yellow-400 mb-2">100%</div>
+                        <p class="text-sm">Expert-Led Projects</p>
+                    </div>
+                    <div class="bg-white/10 glass-effect rounded-lg p-6">
+                        <div class="text-3xl font-bold text-yellow-400 mb-2">0%</div>
+                        <p class="text-sm">Freelance Roulette</p>
+                    </div>
+                    <div class="bg-white/10 glass-effect rounded-lg p-6">
+                        <div class="text-3xl font-bold text-yellow-400 mb-2">24/7</div>
+                        <p class="text-sm">Direct Support</p>
+                    </div>
+                </div>
+
+                <!-- CTA Buttons -->
+                <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                    <button class="px-8 py-4 bg-yellow-400 text-blue-900 rounded-lg font-bold text-lg hover:bg-yellow-300 transition-all hover-lift shadow-elevation-3">
+                        Schedule Free Consultation
+                    </button>
+                    <button class="px-8 py-4 border-2 border-white text-white rounded-lg font-bold text-lg hover:bg-white hover:text-blue-900 transition-all">
+                        View Our Work
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Floating Elements -->
+        <div class="absolute top-20 left-10 w-20 h-20 bg-yellow-400/20 rounded-full animate-float"></div>
+        <div class="absolute bottom-20 right-10 w-32 h-32 bg-teal-400/20 rounded-full animate-float" style="animation-delay: 2s;"></div>
+    </section>
+
+    <!-- Trust Indicators Section -->
+    <section class="py-16 bg-white">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl font-bold text-gray-900 mb-4">Trusted by Industry Leaders</h2>
+                <p class="text-gray-600 text-lg">Fortune 500 companies and innovative startups rely on our expertise</p>
+            </div>
+
+            <div class="grid grid-cols-2 md:grid-cols-6 gap-8 items-center opacity-60">
+                <!-- Client Logo Placeholders -->
+                <div class="bg-gray-200 rounded-lg h-12 flex items-center justify-center">
+                    <span class="text-gray-500 font-medium">Client A</span>
+                </div>
+                <div class="bg-gray-200 rounded-lg h-12 flex items-center justify-center">
+                    <span class="text-gray-500 font-medium">Client B</span>
+                </div>
+                <div class="bg-gray-200 rounded-lg h-12 flex items-center justify-center">
+                    <span class="text-gray-500 font-medium">Client C</span>
+                </div>
+                <div class="bg-gray-200 rounded-lg h-12 flex items-center justify-center">
+                    <span class="text-gray-500 font-medium">Client D</span>
+                </div>
+                <div class="bg-gray-200 rounded-lg h-12 flex items-center justify-center">
+                    <span class="text-gray-500 font-medium">Client E</span>
+                </div>
+                <div class="bg-gray-200 rounded-lg h-12 flex items-center justify-center">
+                    <span class="text-gray-500 font-medium">Client F</span>
+                </div>
+            </div>
+
+            <!-- Certifications -->
+            <div class="flex flex-wrap justify-center gap-6 mt-12">
+                <div class="flex items-center space-x-2">
+                    <div class="w-12 h-12 bg-blue-100 rounded-lg flex items-center justify-center">
+                        <span class="text-blue-600 font-bold">AWS</span>
+                    </div>
+                    <span class="text-sm text-gray-600">AWS Certified Partner</span>
+                </div>
+                <div class="flex items-center space-x-2">
+                    <div class="w-12 h-12 bg-green-100 rounded-lg flex items-center justify-center">
+                        <span class="text-green-600 font-bold">ISO</span>
+                    </div>
+                    <span class="text-sm text-gray-600">ISO 9001:2015 Certified</span>
+                </div>
+                <div class="flex items-center space-x-2">
+                    <div class="w-12 h-12 bg-purple-100 rounded-lg flex items-center justify-center">
+                        <span class="text-purple-600 font-bold">AI</span>
+                    </div>
+                    <span class="text-sm text-gray-600">AI Ethics Certified</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Case Studies Carousel -->
+    <section class="py-20 bg-gray-50" id="case-studies">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold text-gray-900 mb-4">Proven Success Stories</h2>
+                <p class="text-xl text-gray-600">Real results from real clients across industries</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Case Study 1 -->
+                <div class="bg-white rounded-xl shadow-elevation-3 overflow-hidden hover-lift transition-all cursor-pointer">
+                    <div class="h-48 gradient-brand flex items-center justify-center">
+                        <div class="text-center text-white">
+                            <div class="text-4xl font-bold mb-2">340%</div>
+                            <p class="text-sm">ROI Increase</p>
+                        </div>
+                    </div>
+                    <div class="p-6">
+                        <div class="flex items-center mb-4">
+                            <div class="w-12 h-12 bg-gray-200 rounded-lg mr-3"></div>
+                            <div>
+                                <h3 class="font-semibold text-gray-900">Healthcare AI Diagnostics</h3>
+                                <p class="text-sm text-gray-600">Fortune 500 Healthcare</p>
+                            </div>
+                        </div>
+                        <p class="text-gray-700 mb-4">Implemented ML-powered diagnostic system reducing analysis time by 70% while improving accuracy by 40%.</p>
+                        <div class="flex items-center text-teal-600 font-medium">
+                            View Full Case Study
+                            <svg class="w-4 h-4 ml-1" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path>
+                            </svg>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Case Study 2 -->
+                <div class="bg-white rounded-xl shadow-elevation-3 overflow-hidden hover-lift transition-all cursor-pointer">
+                    <div class="h-48 gradient-brand flex items-center justify-center">
+                        <div class="text-center text-white">
+                            <div class="text-4xl font-bold mb-2">$2.5M</div>
+                            <p class="text-sm">Annual Savings</p>
+                        </div>
+                    </div>
+                    <div class="p-6">
+                        <div class="flex items-center mb-4">
+                            <div class="w-12 h-12 bg-gray-200 rounded-lg mr-3"></div>
+                            <div>
+                                <h3 class="font-semibold text-gray-900">Supply Chain Optimization</h3>
+                                <p class="text-sm text-gray-600">Global Manufacturing</p>
+                            </div>
+                        </div>
+                        <p class="text-gray-700 mb-4">AI-driven supply chain platform reducing inventory costs by 35% and improving delivery times by 50%.</p>
+                        <div class="flex items-center text-teal-600 font-medium">
+                            View Full Case Study
+                            <svg class="w-4 h-4 ml-1" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path>
+                            </svg>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Case Study 3 -->
+                <div class="bg-white rounded-xl shadow-elevation-3 overflow-hidden hover-lift transition-all cursor-pointer">
+                    <div class="h-48 gradient-brand flex items-center justify-center">
+                        <div class="text-center text-white">
+                            <div class="text-4xl font-bold mb-2">180%</div>
+                            <p class="text-sm">Conversion Increase</p>
+                        </div>
+                    </div>
+                    <div class="p-6">
+                        <div class="flex items-center mb-4">
+                            <div class="w-12 h-12 bg-gray-200 rounded-lg mr-3"></div>
+                            <div>
+                                <h3 class="font-semibold text-gray-900">Predictive Analytics Platform</h3>
+                                <p class="text-sm text-gray-600">E-commerce Leader</p>
+                            </div>
+                        </div>
+                        <p class="text-gray-700 mb-4">Customer behavior prediction engine increasing conversion rates and reducing churn by 60%.</p>
+                        <div class="flex items-center text-teal-600 font-medium">
+                            View Full Case Study
+                            <svg class="w-4 h-4 ml-1" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path>
+                            </svg>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="text-center mt-12">
+                <button class="px-8 py-3 border-2 border-teal-600 text-teal-600 rounded-lg font-medium hover:bg-teal-600 hover:text-white transition-all">
+                    View All Case Studies
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Overview Grid -->
+    <section class="py-20 bg-white" id="services">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold text-gray-900 mb-4">Comprehensive AI Consulting Services</h2>
+                <p class="text-xl text-gray-600">End-to-end solutions from strategy to implementation</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Service 1 -->
+                <div class="bg-gray-50 rounded-xl p-8 hover-lift transition-all cursor-pointer group">
+                    <div class="w-14 h-14 gradient-brand rounded-lg flex items-center justify-center mb-6 group-hover:scale-110 transition-all">
+                        <svg class="w-7 h-7 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z"></path>
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-semibold text-gray-900 mb-3">AI Strategy Consulting</h3>
+                    <p class="text-gray-600 mb-4">Strategic roadmap development aligned with business objectives and market opportunities.</p>
+                    <ul class="text-sm text-gray-600 space-y-2 mb-6">
+                        <li class="flex items-center">
+                            <svg class="w-4 h-4 text-teal-600 mr-2" fill="currentColor" viewBox="0 0 20 20">
+                                <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path>
+                            </svg>
+                            AI readiness assessment
+                        </li>
+                        <li class="flex items-center">
+                            <svg class="w-4 h-4 text-teal-600 mr-2" fill="currentColor" viewBox="0 0 20 20">
+                                <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path>
+                            </svg>
+                            Technology stack recommendations
+                        </li>
+                        <li class="flex items-center">
+                            <svg class="w-4 h-4 text-teal-600 mr-2" fill="currentColor" viewBox="0 0 20 20">
+                                <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path>
+                            </svg>
+                            ROI modeling and business case
+                        </li>
+                    </ul>
+                    <div class="flex items-center text-teal-600 font-medium">
+                        Learn More
+                        <svg class="w-4 h-4 ml-1" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path>
+                        </svg>
+                    </div>
+                </div>
+
+                <!-- Service 2 -->
+                <div class="bg-gray-50 rounded-xl p-8 hover-lift transition-all cursor-pointer group">
+                    <div class="w-14 h-14 gradient-brand rounded-lg flex items-center justify-center mb-6 group-hover:scale-110 transition-all">
+                        <svg class="w-7 h-7 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6V4m0 2a2 2 0 100 4m0-4a2 2 0 110 4m-6 8a2 2 0 100-4m0 4a2 2 0 110-4m0 4v2m0-6V4m6 6v10m6-2a2 2 0 100-4m0 4a2 2 0 110-4m0 4v2m0-6V4"></path>
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-semibold text-gray-900 mb-3">ML Implementation</h3>
+                    <p class="text-gray-600 mb-4">End-to-end machine learning model development and deployment services.</p>
+                    <ul class="text-sm text-gray-600 space-y-2 mb-6">
+                        <li class="flex items-center">
+                            <svg class="w-4 h-4 text-teal-600 mr-2" fill="currentColor" viewBox="0 0 20 20">
+                                <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path>
+                            </svg>
+                            Custom model development
+                        </li>
+                        <li class="flex items-center">
+                            <svg class="w-4 h-4 text-teal-600 mr-2" fill="currentColor" viewBox="0 0 20 20">
+                                <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path>
+                            </svg>
+                            Cloud deployment & MLOps
+                        </li>
+                        <li class="flex items-center">
+                            <svg class="w-4 h-4 text-teal-600 mr-2" fill="currentColor" viewBox="0 0 20 20">
+                                <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path>
+                            </svg>
+                            Performance optimization
+                        </li>
+                    </ul>
+                    <div class="flex items-center text-teal-600 font-medium">
+                        Learn More
+                        <svg class="w-4 h-4 ml-1" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path>
+                        </svg>
+                    </div>
+                </div>
+
+                <!-- Service 3 -->
+                <div class="bg-gray-50 rounded-xl p-8 hover-lift transition-all cursor-pointer group">
+                    <div class="w-14 h-14 gradient-brand rounded-lg flex items-center justify-center mb-6 group-hover:scale-110 transition-all">
+                        <svg class="w-7 h-7 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z"></path>
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-semibold text-gray-900 mb-3">Data Analytics</h3>
+                    <p class="text-gray-600 mb-4">Advanced analytics solutions to unlock insights from your data assets.</p>
+                    <ul class="text-sm text-gray-600 space-y-2 mb-6">
+                        <li class="flex items-center">
+                            <svg class="w-4 h-4 text-teal-600 mr-2" fill="currentColor" viewBox="0 0 20 20">
+                                <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path>
+                            </svg>
+                            Business intelligence dashboards
+                        </li>
+                        <li class="flex items-center">
+                            <svg class="w-4 h-4 text-teal-600 mr-2" fill="currentColor" viewBox="0 0 20 20">
+                                <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path>
+                            </svg>
+                            Predictive analytics models
+                        </li>
+                        <li class="flex items-center">
+                            <svg class="w-4 h-4 text-teal-600 mr-2" fill="currentColor" viewBox="0 0 20 20">
+                                <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path>
+                            </svg>
+                            Real-time data processing
+                        </li>
+                    </ul>
+                    <div class="flex items-center text-teal-600 font-medium">
+                        Learn More
+                        <svg class="w-4 h-4 ml-1" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path>
+                        </svg>
+                    </div>
+                </div>
+
+                <!-- Service 4 -->
+                <div class="bg-gray-50 rounded-xl p-8 hover-lift transition-all cursor-pointer group">
+                    <div class="w-14 h-14 gradient-brand rounded-lg flex items-center justify-center mb-6 group-hover:scale-110 transition-all">
+                        <svg class="w-7 h-7 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4"></path>
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-semibold text-gray-900 mb-3">Model Development</h3>
+                    <p class="text-gray-600 mb-4">Custom AI model development tailored to your specific business needs.</p>
+                    <ul class="text-sm text-gray-600 space-y-2 mb-6">
+                        <li class="flex items-center">
+                            <svg class="w-4 h-4 text-teal-600 mr-2" fill="currentColor" viewBox="0 0 20 20">
+                                <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path>
+                            </svg>
+                            NLP & computer vision models
+                        </li>
+                        <li class="flex items-center">
+                            <svg class="w-4 h-4 text-teal-600 mr-2" fill="currentColor" viewBox="0 0 20 20">
+                                <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path>
+                            </svg>
+                            Deep learning architectures
+                        </li>
+                        <li class="flex items-center">
+                            <svg class="w-4 h-4 text-teal-600 mr-2" fill="currentColor" viewBox="0 0 20 20">
+                                <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path>
+                            </svg>
+                            Model validation & testing
+                        </li>
+                    </ul>
+                    <div class="flex items-center text-teal-600 font-medium">
+                        Learn More
+                        <svg class="w-4 h-4 ml-1" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path>
+                        </svg>
+                    </div>
+                </div>
+
+                <!-- Service 5 -->
+                <div class="bg-gray-50 rounded-xl p-8 hover-lift transition-all cursor-pointer group">
+                    <div class="w-14 h-14 gradient-brand rounded-lg flex items-center justify-center mb-6 group-hover:scale-110 transition-all">
+                        <svg class="w-7 h-7 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"></path>
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-semibold text-gray-900 mb-3">Process Automation</h3>
+                    <p class="text-gray-600 mb-4">Intelligent automation solutions to streamline business operations.</p>
+                    <ul class="text-sm text-gray-600 space-y-2 mb-6">
+                        <li class="flex items-center">
+                            <svg class="w-4 h-4 text-teal-600 mr-2" fill="currentColor" viewBox="0 0 20 20">
+                                <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path>
+                            </svg>
+                            Workflow automation
+                        </li>
+                        <li class="flex items-center">
+                            <svg class="w-4 h-4 text-teal-600 mr-2" fill="currentColor" viewBox="0 0 20 20">
+                                <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path>
+                            </svg>
+                            RPA implementation
+                        </li>
+                        <li class="flex items-center">
+                            <svg class="w-4 h-4 text-teal-600 mr-2" fill="currentColor" viewBox="0 0 20 20">
+                                <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path>
+                            </svg>
+                            Process optimization
+                        </li>
+                    </ul>
+                    <div class="flex items-center text-teal-600 font-medium">
+                        Learn More
+                        <svg class="w-4 h-4 ml-1" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path>
+                        </svg>
+                    </div>
+                </div>
+
+                <!-- Service 6 -->
+                <div class="bg-gray-50 rounded-xl p-8 hover-lift transition-all cursor-pointer group">
+                    <div class="w-14 h-14 gradient-brand rounded-lg flex items-center justify-center mb-6 group-hover:scale-110 transition-all">
+                        <svg class="w-7 h-7 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253"></path>
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-semibold text-gray-900 mb-3">Training & Support</h3>
+                    <p class="text-gray-600 mb-4">Comprehensive training programs and ongoing support for your team.</p>
+                    <ul class="text-sm text-gray-600 space-y-2 mb-6">
+                        <li class="flex items-center">
+                            <svg class="w-4 h-4 text-teal-600 mr-2" fill="currentColor" viewBox="0 0 20 20">
+                                <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path>
+                            </svg>
+                            AI literacy programs
+                        </li>
+                        <li class="flex items-center">
+                            <svg class="w-4 h-4 text-teal-600 mr-2" fill="currentColor" viewBox="0 0 20 20">
+                                <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path>
+                            </svg>
+                            Technical workshops
+                        </li>
+                        <li class="flex items-center">
+                            <svg class="w-4 h-4 text-teal-600 mr-2" fill="currentColor" viewBox="0 0 20 20">
+                                <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path>
+                            </svg>
+                            Ongoing maintenance
+                        </li>
+                    </ul>
+                    <div class="flex items-center text-teal-600 font-medium">
+                        Learn More
+                        <svg class="w-4 h-4 ml-1" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path>
+                        </svg>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Us Section -->
+    <section class="py-20 gradient-brand">
+        <div class="container mx-auto px-6">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+                <div class="text-white">
+                    <h2 class="text-4xl font-bold mb-6">Why Choose Symbiotic7 Over Marketplaces?</h2>
+                    <div class="space-y-6">
+                        <div class="flex items-start">
+                            <div class="w-12 h-12 bg-yellow-400 rounded-lg flex items-center justify-center mr-4 flex-shrink-0">
+                                <svg class="w-6 h-6 text-blue-900" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+                                </svg>
+                            </div>
+                            <div>
+                                <h3 class="text-xl font-semibold mb-2">15 Years Proven Track Record</h3>
+                                <p class="text-blue-100">Unlike marketplace freelancers, we have a decade and a half of successful enterprise implementations.</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start">
+                            <div class="w-12 h-12 bg-yellow-400 rounded-lg flex items-center justify-center mr-4 flex-shrink-0">
+                                <svg class="w-6 h-6 text-blue-900" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 4.354a4 4 0 110 5.292M15 21H3v-1a6 6 0 0112 0v1zm0 0h6v-1a6 6 0 00-9-5.197M13 7a4 4 0 11-8 0 4 4 0 018 0z"></path>
+                                </svg>
+                            </div>
+                            <div>
+                                <h3 class="text-xl font-semibold mb-2">Dedicated Expert Team</h3>
+                                <p class="text-blue-100">Work with a coordinated team of specialists, not a single freelancer with limited capabilities.</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start">
+                            <div class="w-12 h-12 bg-yellow-400 rounded-lg flex items-center justify-center mr-4 flex-shrink-0">
+                                <svg class="w-6 h-6 text-blue-900" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"></path>
+                                </svg>
+                            </div>
+                            <div>
+                                <h3 class="text-xl font-semibold mb-2">Enterprise-Grade Security & Compliance</h3>
+                                <p class="text-blue-100">Full compliance with industry standards including SOC 2, HIPAA, and GDPR.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="bg-white rounded-xl p-8 shadow-elevation-3">
+                    <h3 class="text-2xl font-bold text-gray-900 mb-6">Compare: Symbiotic7 vs. Marketplaces</h3>
+                    <div class="space-y-4">
+                        <div class="flex items-center justify-between py-3 border-b">
+                            <span class="font-medium">Experience Level</span>
+                            <div class="flex items-center">
+                                <span class="text-green-600 font-semibold mr-4">15+ Years</span>
+                                <span class="text-red-600">Variable</span>
+                            </div>
+                        </div>
+                        <div class="flex items-center justify-between py-3 border-b">
+                            <span class="font-medium">Quality Guarantee</span>
+                            <div class="flex items-center">
+                                <span class="text-green-600 font-semibold mr-4">100%</span>
+                                <span class="text-red-600">No Guarantee</span>
+                            </div>
+                        </div>
+                        <div class="flex items-center justify-between py-3 border-b">
+                            <span class="font-medium">Support Availability</span>
+                            <div class="flex items-center">
+                                <span class="text-green-600 font-semibold mr-4">24/7</span>
+                                <span class="text-red-600">Limited</span>
+                            </div>
+                        </div>
+                        <div class="flex items-center justify-between py-3 border-b">
+                            <span class="font-medium">Team Coordination</span>
+                            <div class="flex items-center">
+                                <span class="text-green-600 font-semibold mr-4">Integrated</span>
+                                <span class="text-red-600">Fragmented</span>
+                            </div>
+                        </div>
+                        <div class="flex items-center justify-between py-3">
+                            <span class="font-medium">Risk Level</span>
+                            <div class="flex items-center">
+                                <span class="text-green-600 font-semibold mr-4">Minimal</span>
+                                <span class="text-red-600">High</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Final CTA Section -->
+    <section class="py-20 bg-gray-50">
+        <div class="container mx-auto px-6 text-center">
+            <h2 class="text-4xl font-bold text-gray-900 mb-6">Ready to Transform Your Business with AI?</h2>
+            <p class="text-xl text-gray-600 mb-8 max-w-3xl mx-auto">
+                Join the hundreds of companies that have achieved breakthrough results with our expert AI consulting services.
+            </p>
+            <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                <button class="px-8 py-4 gradient-brand text-white rounded-lg font-bold text-lg hover:opacity-90 transition-all hover-lift shadow-elevation-3">
+                    Schedule Free Strategy Session
+                </button>
+                <button class="px-8 py-4 border-2 border-gray-300 text-gray-700 rounded-lg font-bold text-lg hover:bg-gray-50 transition-all">
+                    Download Capabilities Deck
+                </button>
+            </div>
+
+            <div class="mt-12 flex items-center justify-center space-x-8 text-sm text-gray-600">
+                <div class="flex items-center">
+                    <svg class="w-5 h-5 text-green-500 mr-2" fill="currentColor" viewBox="0 0 20 20">
+                        <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path>
+                    </svg>
+                    No-obligation consultation
+                </div>
+                <div class="flex items-center">
+                    <svg class="w-5 h-5 text-green-500 mr-2" fill="currentColor" viewBox="0 0 20 20">
+                        <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path>
+                    </svg>
+                    Response within 24 hours
+                </div>
+                <div class="flex items-center">
+                    <svg class="w-5 h-5 text-green-500 mr-2" fill="currentColor" viewBox="0 0 20 20">
+                        <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path>
+                    </svg>
+                    Custom roadmap proposal
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-12">
+        <div class="container mx-auto px-6">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+                <div>
+                    <div class="flex items-center space-x-2 mb-4">
+                        <div class="w-10 h-10 gradient-brand rounded-lg flex items-center justify-center">
+                            <span class="text-white font-bold text-xl">S7</span>
+                        </div>
+                        <span class="text-xl font-bold">Symbiotic7 Solutions</span>
+                    </div>
+                    <p class="text-gray-400">15 years of excellence in AI consulting and implementation.</p>
+                </div>
+                <div>
+                    <h4 class="font-semibold mb-4">Services</h4>
+                    <ul class="space-y-2 text-gray-400">
+                        <li><a href="#" class="hover:text-white transition-all">AI Strategy</a></li>
+                        <li><a href="#" class="hover:text-white transition-all">ML Implementation</a></li>
+                        <li><a href="#" class="hover:text-white transition-all">Data Analytics</a></li>
+                        <li><a href="#" class="hover:text-white transition-all">Process Automation</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-semibold mb-4">Company</h4>
+                    <ul class="space-y-2 text-gray-400">
+                        <li><a href="#" class="hover:text-white transition-all">About Us</a></li>
+                        <li><a href="#" class="hover:text-white transition-all">Case Studies</a></li>
+                        <li><a href="#" class="hover:text-white transition-all">Blog</a></li>
+                        <li><a href="#" class="hover:text-white transition-all">Careers</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-semibold mb-4">Contact</h4>
+                    <ul class="space-y-2 text-gray-400">
+                        <li>info@symbiotic7solutions.com</li>
+                        <li>+1 (555) 123-4567</li>
+                        <li>Monday - Friday: 9AM - 6PM EST</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="border-t border-gray-800 mt-8 pt-8 text-center text-gray-400">
+                <p>&copy; 2024 Symbiotic7 Solutions. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>

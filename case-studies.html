@@ -1,0 +1,688 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Case Studies - Symbiotic7 Solutions</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Merriweather:wght@300;400;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --deep-trust-blue: #1A365D;
+            --innovation-teal: #00A896;
+            --premium-gold: #D69E2E;
+            --light-gray: #F7FAFC;
+            --medium-gray: #718096;
+            --dark-gray: #2D3748;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+
+        .serif-font {
+            font-family: 'Merriweather', serif;
+        }
+
+        .gradient-brand {
+            background: linear-gradient(135deg, #1A365D 0%, #00A896 100%);
+        }
+
+        .gradient-gold {
+            background: linear-gradient(135deg, #D69E2E 0%, #F6E05E 100%);
+        }
+
+        .shadow-elevation-1 {
+            box-shadow: 0 1px 3px rgba(0, 0, 0, 0.12), 0 1px 2px rgba(0, 0, 0, 0.24);
+        }
+
+        .shadow-elevation-2 {
+            box-shadow: 0 3px 6px rgba(0, 0, 0, 0.16), 0 3px 6px rgba(0, 0, 0, 0.23);
+        }
+
+        .shadow-elevation-3 {
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.19), 0 6px 6px rgba(0, 0, 0, 0.23);
+        }
+
+        .transition-all {
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        .hover-lift:hover {
+            transform: translateY(-4px);
+        }
+
+        .glass-effect {
+            background: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+        }
+
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .animate-fade-in-up {
+            animation: fadeInUp 0.8s ease-out;
+        }
+
+        .pattern-dots {
+            background-image: radial-gradient(circle, rgba(0, 168, 150, 0.1) 1px, transparent 1px);
+            background-size: 20px 20px;
+        }
+
+        .filter-active {
+            background-color: #00A896;
+            color: white;
+        }
+
+        .case-study-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+            gap: 2rem;
+        }
+    </style>
+</head>
+<body class="bg-gray-50">
+    <!-- Navigation Header -->
+    <header class="fixed top-0 w-full bg-white shadow-elevation-1 z-50">
+        <nav class="container mx-auto px-6 py-4">
+            <div class="flex items-center justify-between">
+                <div class="flex items-center space-x-2">
+                    <!-- Logo Placeholder -->
+                    <div class="w-10 h-10 gradient-brand rounded-lg flex items-center justify-center">
+                        <span class="text-white font-bold text-xl">S7</span>
+                    </div>
+                    <span class="text-xl font-bold text-gray-900">Symbiotic7 Solutions</span>
+                </div>
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="index.html" class="text-gray-700 hover:text-teal-600 transition-all">Home</a>
+                    <a href="services.html" class="text-gray-700 hover:text-teal-600 transition-all">Services</a>
+                    <a href="case-studies.html" class="text-teal-600 font-medium">Case Studies</a>
+                    <a href="#about" class="text-gray-700 hover:text-teal-600 transition-all">About</a>
+                    <a href="#contact" class="text-gray-700 hover:text-teal-600 transition-all">Contact</a>
+                    <button class="px-6 py-2 gradient-brand text-white rounded-lg font-medium hover:opacity-90 transition-all">
+                        Book Consultation
+                    </button>
+                </div>
+                <button class="md:hidden text-gray-700">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+                    </svg>
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="relative pt-32 pb-20 gradient-brand pattern-dots">
+        <div class="absolute inset-0 bg-black opacity-10"></div>
+        <div class="container mx-auto px-6 relative z-10">
+            <div class="text-center text-white max-w-4xl mx-auto animate-fade-in-up">
+                <div class="inline-flex items-center bg-white/20 glass-effect rounded-full px-6 py-3 mb-8">
+                    <div class="w-8 h-8 bg-yellow-400 rounded-full flex items-center justify-center mr-3">
+                        <span class="text-blue-900 font-bold text-sm">15</span>
+                    </div>
+                    <span class="font-medium">Years of Proven Results Across Industries</span>
+                </div>
+
+                <h1 class="text-4xl md:text-5xl font-bold mb-6 leading-tight">
+                    Success Stories That<br>
+                    <span class="text-yellow-400">Speak for Themselves</span>
+                </h1>
+
+                <p class="text-xl md:text-2xl mb-8 text-blue-100 serif-font">
+                    Real-world AI implementations delivering measurable business impact for Fortune 500 companies and innovative startups.
+                </p>
+
+                <div class="flex items-center justify-center space-x-12 text-white">
+                    <div class="text-center">
+                        <div class="text-4xl font-bold text-yellow-400">500+</div>
+                        <p class="text-sm">Projects Completed</p>
+                    </div>
+                    <div class="text-center">
+                        <div class="text-4xl font-bold text-yellow-400">95%</div>
+                        <p class="text-sm">Client Satisfaction</p>
+                    </div>
+                    <div class="text-center">
+                        <div class="text-4xl font-bold text-yellow-400">$50M+</div>
+                        <p class="text-sm">ROI Generated</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Industry Filter -->
+    <section class="py-8 bg-white sticky top-16 z-40 shadow-sm">
+        <div class="container mx-auto px-6">
+            <div class="flex flex-wrap justify-center gap-4">
+                <button class="px-6 py-2 rounded-full font-medium transition-all filter-active" data-industry="all">
+                    All Industries
+                </button>
+                <button class="px-6 py-2 rounded-full font-medium bg-gray-100 text-gray-700 hover:bg-gray-200 transition-all" data-industry="healthcare">
+                    Healthcare
+                </button>
+                <button class="px-6 py-2 rounded-full font-medium bg-gray-100 text-gray-700 hover:bg-gray-200 transition-all" data-industry="financial">
+                    Financial Services
+                </button>
+                <button class="px-6 py-2 rounded-full font-medium bg-gray-100 text-gray-700 hover:bg-gray-200 transition-all" data-industry="manufacturing">
+                    Manufacturing
+                </button>
+                <button class="px-6 py-2 rounded-full font-medium bg-gray-100 text-gray-700 hover:bg-gray-200 transition-all" data-industry="retail">
+                    Retail & E-commerce
+                </button>
+                <button class="px-6 py-2 rounded-full font-medium bg-gray-100 text-gray-700 hover:bg-gray-200 transition-all" data-industry="technology">
+                    Technology
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Case Studies Grid -->
+    <section class="py-20 bg-gray-50">
+        <div class="container mx-auto px-6">
+            <div class="case-study-grid" id="case-studies-grid">
+                <!-- Healthcare Case Study -->
+                <div class="bg-white rounded-xl shadow-elevation-3 overflow-hidden hover-lift transition-all case-study-card" data-industry="healthcare">
+                    <div class="h-48 gradient-brand flex items-center justify-center relative">
+                        <div class="absolute top-4 left-4 bg-white/90 rounded-lg px-3 py-1">
+                            <span class="text-xs font-medium text-blue-900">HEALTHCARE</span>
+                        </div>
+                        <div class="text-center text-white">
+                            <div class="text-5xl font-bold mb-2">340%</div>
+                            <p class="text-sm">ROI Increase</p>
+                        </div>
+                    </div>
+                    <div class="p-6">
+                        <div class="flex items-center mb-4">
+                            <div class="w-12 h-12 bg-blue-100 rounded-lg mr-3 flex items-center justify-center">
+                                <span class="text-blue-600 font-bold text-sm">MH</span>
+                            </div>
+                            <div>
+                                <h3 class="font-semibold text-gray-900">MediHealth Diagnostics</h3>
+                                <p class="text-sm text-gray-600">Fortune 500 Healthcare Provider</p>
+                            </div>
+                        </div>
+
+                        <div class="mb-4">
+                            <h4 class="font-medium text-gray-900 mb-2">Challenge</h4>
+                            <p class="text-sm text-gray-600">Manual diagnostic processes were causing 40% error rates and 72-hour turnaround times for critical patient results.</p>
+                        </div>
+
+                        <div class="mb-4">
+                            <h4 class="font-medium text-gray-900 mb-2">Solution</h4>
+                            <p class="text-sm text-gray-600">Implemented AI-powered diagnostic system with computer vision and predictive analytics for automated analysis.</p>
+                        </div>
+
+                        <div class="grid grid-cols-3 gap-2 mb-6">
+                            <div class="text-center">
+                                <div class="text-lg font-bold text-teal-600">70%</div>
+                                <p class="text-xs text-gray-600">Time Reduction</p>
+                            </div>
+                            <div class="text-center">
+                                <div class="text-lg font-bold text-teal-600">40%</div>
+                                <p class="text-xs text-gray-600">Accuracy Improvement</p>
+                            </div>
+                            <div class="text-center">
+                                <div class="text-lg font-bold text-teal-600">24/7</div>
+                                <p class="text-xs text-gray-600">Availability</p>
+                            </div>
+                        </div>
+
+                        <button class="w-full px-4 py-2 border border-teal-600 text-teal-600 rounded-lg font-medium hover:bg-teal-600 hover:text-white transition-all">
+                            View Full Case Study
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Financial Services Case Study -->
+                <div class="bg-white rounded-xl shadow-elevation-3 overflow-hidden hover-lift transition-all case-study-card" data-industry="financial">
+                    <div class="h-48 gradient-brand flex items-center justify-center relative">
+                        <div class="absolute top-4 left-4 bg-white/90 rounded-lg px-3 py-1">
+                            <span class="text-xs font-medium text-blue-900">FINANCIAL</span>
+                        </div>
+                        <div class="text-center text-white">
+                            <div class="text-5xl font-bold mb-2">$2.5M</div>
+                            <p class="text-sm">Annual Savings</p>
+                        </div>
+                    </div>
+                    <div class="p-6">
+                        <div class="flex items-center mb-4">
+                            <div class="w-12 h-12 bg-green-100 rounded-lg mr-3 flex items-center justify-center">
+                                <span class="text-green-600 font-bold text-sm">GF</span>
+                            </div>
+                            <div>
+                                <h3 class="font-semibold text-gray-900">Global Finance Corp</h3>
+                                <p class="text-sm text-gray-600">International Banking Group</p>
+                            </div>
+                        </div>
+
+                        <div class="mb-4">
+                            <h4 class="font-medium text-gray-900 mb-2">Challenge</h4>
+                            <p class="text-sm text-gray-600">Inefficient supply chain management causing excessive inventory costs and delayed deliveries affecting customer satisfaction.</p>
+                        </div>
+
+                        <div class="mb-4">
+                            <h4 class="font-medium text-gray-900 mb-2">Solution</h4>
+                            <p class="text-sm text-gray-600">AI-driven supply chain optimization platform with predictive demand forecasting and automated inventory management.</p>
+                        </div>
+
+                        <div class="grid grid-cols-3 gap-2 mb-6">
+                            <div class="text-center">
+                                <div class="text-lg font-bold text-teal-600">35%</div>
+                                <p class="text-xs text-gray-600">Cost Reduction</p>
+                            </div>
+                            <div class="text-center">
+                                <div class="text-lg font-bold text-teal-600">50%</div>
+                                <p class="text-xs text-gray-600">Faster Delivery</p>
+                            </div>
+                            <div class="text-center">
+                                <div class="text-lg font-bold text-teal-600">98%</div>
+                                <p class="text-xs text-gray-600">Accuracy</p>
+                            </div>
+                        </div>
+
+                        <button class="w-full px-4 py-2 border border-teal-600 text-teal-600 rounded-lg font-medium hover:bg-teal-600 hover:text-white transition-all">
+                            View Full Case Study
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Retail Case Study -->
+                <div class="bg-white rounded-xl shadow-elevation-3 overflow-hidden hover-lift transition-all case-study-card" data-industry="retail">
+                    <div class="h-48 gradient-brand flex items-center justify-center relative">
+                        <div class="absolute top-4 left-4 bg-white/90 rounded-lg px-3 py-1">
+                            <span class="text-xs font-medium text-blue-900">RETAIL</span>
+                        </div>
+                        <div class="text-center text-white">
+                            <div class="text-5xl font-bold mb-2">180%</div>
+                            <p class="text-sm">Conversion Increase</p>
+                        </div>
+                    </div>
+                    <div class="p-6">
+                        <div class="flex items-center mb-4">
+                            <div class="w-12 h-12 bg-purple-100 rounded-lg mr-3 flex items-center justify-center">
+                                <span class="text-purple-600 font-bold text-sm">RS</span>
+                            </div>
+                            <div>
+                                <h3 class="font-semibold text-gray-900">RetailSpark</h3>
+                                <p class="text-sm text-gray-600">E-commerce Marketplace Leader</p>
+                            </div>
+                        </div>
+
+                        <div class="mb-4">
+                            <h4 class="font-medium text-gray-900 mb-2">Challenge</h4>
+                            <p class="text-sm text-gray-600">Low conversion rates and high customer churn due to poor personalization and irrelevant product recommendations.</p>
+                        </div>
+
+                        <div class="mb-4">
+                            <h4 class="font-medium text-gray-900 mb-2">Solution</h4>
+                            <p class="text-sm text-gray-600">Implemented predictive analytics platform with real-time customer behavior analysis and personalized recommendation engine.</p>
+                        </div>
+
+                        <div class="grid grid-cols-3 gap-2 mb-6">
+                            <div class="text-center">
+                                <div class="text-lg font-bold text-teal-600">180%</div>
+                                <p class="text-xs text-gray-600">Conversion Rate</p>
+                            </div>
+                            <div class="text-center">
+                                <div class="text-lg font-bold text-teal-600">60%</div>
+                                <p class="text-xs text-gray-600">Churn Reduction</p>
+                            </div>
+                            <div class="text-center">
+                                <div class="text-lg font-bold text-teal-600">3x</div>
+                                <p class="text-xs text-gray-600">Revenue Growth</p>
+                            </div>
+                        </div>
+
+                        <button class="w-full px-4 py-2 border border-teal-600 text-teal-600 rounded-lg font-medium hover:bg-teal-600 hover:text-white transition-all">
+                            View Full Case Study
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Manufacturing Case Study -->
+                <div class="bg-white rounded-xl shadow-elevation-3 overflow-hidden hover-lift transition-all case-study-card" data-industry="manufacturing">
+                    <div class="h-48 gradient-brand flex items-center justify-center relative">
+                        <div class="absolute top-4 left-4 bg-white/90 rounded-lg px-3 py-1">
+                            <span class="text-xs font-medium text-blue-900">MANUFACTURING</span>
+                        </div>
+                        <div class="text-center text-white">
+                            <div class="text-5xl font-bold mb-2">85%</div>
+                            <p class="text-sm">Downtime Reduction</p>
+                        </div>
+                    </div>
+                    <div class="p-6">
+                        <div class="flex items-center mb-4">
+                            <div class="w-12 h-12 bg-orange-100 rounded-lg mr-3 flex items-center justify-center">
+                                <span class="text-orange-600 font-bold text-sm">AT</span>
+                            </div>
+                            <div>
+                                <h3 class="font-semibold text-gray-900">AutoTech Industries</h3>
+                                <p class="text-sm text-gray-600">Automotive Parts Manufacturer</p>
+                            </div>
+                        </div>
+
+                        <div class="mb-4">
+                            <h4 class="font-medium text-gray-900 mb-2">Challenge</h4>
+                            <p class="text-sm text-gray-600">Frequent equipment failures causing production delays and millions in lost revenue due to reactive maintenance.</p>
+                        </div>
+
+                        <div class="mb-4">
+                            <h4 class="font-medium text-gray-900 mb-2">Solution</h4>
+                            <p class="text-sm text-gray-600">Predictive maintenance system using IoT sensors and machine learning to forecast equipment failures before they occur.</p>
+                        </div>
+
+                        <div class="grid grid-cols-3 gap-2 mb-6">
+                            <div class="text-center">
+                                <div class="text-lg font-bold text-teal-600">85%</div>
+                                <p class="text-xs text-gray-600">Downtime Reduction</p>
+                            </div>
+                            <div class="text-center">
+                                <div class="text-lg font-bold text-teal-600">40%</div>
+                                <p class="text-xs text-gray-600">Maintenance Savings</p>
+                            </div>
+                            <div class="text-center">
+                                <div class="text-lg font-bold text-teal-600">92%</div>
+                                <p class="text-xs text-gray-600">Accuracy</p>
+                            </div>
+                        </div>
+
+                        <button class="w-full px-4 py-2 border border-teal-600 text-teal-600 rounded-lg font-medium hover:bg-teal-600 hover:text-white transition-all">
+                            View Full Case Study
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Technology Case Study -->
+                <div class="bg-white rounded-xl shadow-elevation-3 overflow-hidden hover-lift transition-all case-study-card" data-industry="technology">
+                    <div class="h-48 gradient-brand flex items-center justify-center relative">
+                        <div class="absolute top-4 left-4 bg-white/90 rounded-lg px-3 py-1">
+                            <span class="text-xs font-medium text-blue-900">TECHNOLOGY</span>
+                        </div>
+                        <div class="text-center text-white">
+                            <div class="text-5xl font-bold mb-2">250%</div>
+                            <p class="text-sm">Productivity Boost</p>
+                        </div>
+                    </div>
+                    <div class="p-6">
+                        <div class="flex items-center mb-4">
+                            <div class="w-12 h-12 bg-indigo-100 rounded-lg mr-3 flex items-center justify-center">
+                                <span class="text-indigo-600 font-bold text-sm">CS</span>
+                            </div>
+                            <div>
+                                <h3 class="font-semibold text-gray-900">CloudSync Solutions</h3>
+                                <p class="text-sm text-gray-600">SaaS Platform Provider</p>
+                            </div>
+                        </div>
+
+                        <div class="mb-4">
+                            <h4 class="font-medium text-gray-900 mb-2">Challenge</h4>
+                            <p class="text-sm text-gray-600">Manual customer support processes causing long response times and declining customer satisfaction scores.</p>
+                        </div>
+
+                        <div class="mb-4">
+                            <h4 class="font-medium text-gray-900 mb-2">Solution</h4>
+                            <p class="text-sm text-gray-600">AI-powered customer support platform with natural language processing and automated ticket routing.</p>
+                        </div>
+
+                        <div class="grid grid-cols-3 gap-2 mb-6">
+                            <div class="text-center">
+                                <div class="text-lg font-bold text-teal-600">250%</div>
+                                <p class="text-xs text-gray-600">Productivity Boost</p>
+                            </div>
+                            <div class="text-center">
+                                <div class="text-lg font-bold text-teal-600">80%</div>
+                                <p class="text-xs text-gray-600">Response Time</p>
+                            </div>
+                            <div class="text-center">
+                                <div class="text-lg font-bold text-teal-600">95%</div>
+                                <p class="text-xs text-gray-600">CSAT Score</p>
+                            </div>
+                        </div>
+
+                        <button class="w-full px-4 py-2 border border-teal-600 text-teal-600 rounded-lg font-medium hover:bg-teal-600 hover:text-white transition-all">
+                            View Full Case Study
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Additional Healthcare Case Study -->
+                <div class="bg-white rounded-xl shadow-elevation-3 overflow-hidden hover-lift transition-all case-study-card" data-industry="healthcare">
+                    <div class="h-48 gradient-brand flex items-center justify-center relative">
+                        <div class="absolute top-4 left-4 bg-white/90 rounded-lg px-3 py-1">
+                            <span class="text-xs font-medium text-blue-900">HEALTHCARE</span>
+                        </div>
+                        <div class="text-center text-white">
+                            <div class="text-5xl font-bold mb-2">200%</div>
+                            <p class="text-sm">Throughput Increase</p>
+                        </div>
+                    </div>
+                    <div class="p-6">
+                        <div class="flex items-center mb-4">
+                            <div class="w-12 h-12 bg-blue-100 rounded-lg mr-3 flex items-center justify-center">
+                                <span class="text-blue-600 font-bold text-sm">PH</span>
+                            </div>
+                            <div>
+                                <h3 class="font-semibold text-gray-900">Prime Health Network</h3>
+                                <p class="text-sm text-gray-600">Regional Hospital Chain</p>
+                            </div>
+                        </div>
+
+                        <div class="mb-4">
+                            <h4 class="font-medium text-gray-900 mb-2">Challenge</h4>
+                            <p class="text-sm text-gray-600">Overwhelmed emergency departments with long wait times and inefficient patient triage processes.</p>
+                        </div>
+
+                        <div class="mb-4">
+                            <h4 class="font-medium text-gray-900 mb-2">Solution</h4>
+                            <p class="text-sm text-gray-600">AI-driven patient triage system with predictive modeling for resource allocation and priority scheduling.</p>
+                        </div>
+
+                        <div class="grid grid-cols-3 gap-2 mb-6">
+                            <div class="text-center">
+                                <div class="text-lg font-bold text-teal-600">200%</div>
+                                <p class="text-xs text-gray-600">Throughput Increase</p>
+                            </div>
+                            <div class="text-center">
+                                <div class="text-lg font-bold text-teal-600">65%</div>
+                                <p class="text-xs text-gray-600">Wait Time Reduction</p>
+                            </div>
+                            <div class="text-center">
+                                <div class="text-lg font-bold text-teal-600">45%</div>
+                                <p class="text-xs text-gray-600">Cost Savings</p>
+                            </div>
+                        </div>
+
+                        <button class="w-full px-4 py-2 border border-teal-600 text-teal-600 rounded-lg font-medium hover:bg-teal-600 hover:text-white transition-all">
+                            View Full Case Study
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Load More Button -->
+            <div class="text-center mt-12">
+                <button class="px-8 py-3 border-2 border-teal-600 text-teal-600 rounded-lg font-medium hover:bg-teal-600 hover:text-white transition-all">
+                    Load More Case Studies
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Client Testimonials -->
+    <section class="py-20 bg-white">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold text-gray-900 mb-4">What Our Clients Say</h2>
+                <p class="text-xl text-gray-600">Success stories from the companies we've transformed</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="bg-gray-50 rounded-xl p-8">
+                    <div class="flex items-center mb-4">
+                        <img src="https://picsum.photos/seed/person1/60/60.jpg" alt="Client" class="w-12 h-12 rounded-full mr-4">
+                        <div>
+                            <h4 class="font-semibold text-gray-900">Sarah Johnson</h4>
+                            <p class="text-sm text-gray-600">CTO, MediHealth Diagnostics</p>
+                        </div>
+                    </div>
+                    <div class="flex mb-4">
+                        <svg class="w-5 h-5 text-yellow-400" fill="currentColor" viewBox="0 0 20 20">
+                            <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path>
+                        </svg>
+                        <svg class="w-5 h-5 text-yellow-400" fill="currentColor" viewBox="0 0 20 20">
+                            <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path>
+                        </svg>
+                        <svg class="w-5 h-5 text-yellow-400" fill="currentColor" viewBox="0 0 20 20">
+                            <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path>
+                        </svg>
+                        <svg class="w-5 h-5 text-yellow-400" fill="currentColor" viewBox="0 0 20 20">
+                            <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path>
+                        </svg>
+                        <svg class="w-5 h-5 text-yellow-400" fill="currentColor" viewBox="0 0 20 20">
+                            <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path>
+                        </svg>
+                    </div>
+                    <p class="text-gray-700 italic">"Symbiotic7 transformed our diagnostic processes. The ROI exceeded our expectations by 3x, and patient outcomes have improved dramatically. Their expertise is unmatched."</p>
+                </div>
+
+                <div class="bg-gray-50 rounded-xl p-8">
+                    <div class="flex items-center mb-4">
+                        <img src="https://picsum.photos/seed/person2/60/60.jpg" alt="Client" class="w-12 h-12 rounded-full mr-4">
+                        <div>
+                            <h4 class="font-semibold text-gray-900">Michael Chen</h4>
+                            <p class="text-sm text-gray-600">VP Operations, Global Finance Corp</p>
+                        </div>
+                    </div>
+                    <div class="flex mb-4">
+                        <svg class="w-5 h-5 text-yellow-400" fill="currentColor" viewBox="0 0 20 20">
+                            <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path>
+                        </svg>
+                        <svg class="w-5 h-5 text-yellow-400" fill="currentColor" viewBox="0 0 20 20">
+                            <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path>
+                        </svg>
+                        <svg class="w-5 h-5 text-yellow-400" fill="currentColor" viewBox="0 0 20 20">
+                            <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path>
+                        </svg>
+                        <svg class="w-5 h-5 text-yellow-400" fill="currentColor" viewBox="0 0 20 20">
+                            <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path>
+                        </svg>
+                        <svg class="w-5 h-5 text-yellow-400" fill="currentColor" viewBox="0 0 20 20">
+                            <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path>
+                        </svg>
+                    </div>
+                    <p class="text-gray-700 italic">"The supply chain optimization delivered by Symbiotic7 has been game-changing. We've reduced costs by millions while improving customer satisfaction. Their 15 years of experience really shows."</p>
+                </div>
+
+                <div class="bg-gray-50 rounded-xl p-8">
+                    <div class="flex items-center mb-4">
+                        <img src="https://picsum.photos/seed/person3/60/60.jpg" alt="Client" class="w-12 h-12 rounded-full mr-4">
+                        <div>
+                            <h4 class="font-semibold text-gray-900">Emily Rodriguez</h4>
+                            <p class="text-sm text-gray-600">CEO, RetailSpark</p>
+                        </div>
+                    </div>
+                    <div class="flex mb-4">
+                        <svg class="w-5 h-5 text-yellow-400" fill="currentColor" viewBox="0 0 20 20">
+                            <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path>
+                        </svg>
+                        <svg class="w-5 h-5 text-yellow-400" fill="currentColor" viewBox="0 0 20 20">
+                            <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path>
+                        </svg>
+                        <svg class="w-5 h-5 text-yellow-400" fill="currentColor" viewBox="0 0 20 20">
+                            <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path>
+                        </svg>
+                        <svg class="w-5 h-5 text-yellow-400" fill="currentColor" viewBox="0 0 20 20">
+                            <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path>
+                        </svg>
+                        <svg class="w-5 h-5 text-yellow-400" fill="currentColor" viewBox="0 0 20 20">
+                            <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path>
+                        </svg>
+                    </div>
+                    <p class="text-gray-700 italic">"Working with Symbiotic7 versus freelancers was night and day. Their coordinated team approach and deep expertise delivered results that transformed our business."</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Results Summary -->
+    <section class="py-20 gradient-brand">
+        <div class="container mx-auto px-6 text-center">
+            <h2 class="text-4xl font-bold text-white mb-12">Proven Impact Across Industries</h2>
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-8 max-w-4xl mx-auto">
+                <div class="text-center">
+                    <div class="text-5xl font-bold text-yellow-400 mb-2">500+</div>
+                    <p class="text-white">Projects Delivered</p>
+                </div>
+                <div class="text-center">
+                    <div class="text-5xl font-bold text-yellow-400 mb-2">$50M+</div>
+                    <p class="text-white">Client ROI</p>
+                </div>
+                <div class="text-center">
+                    <div class="text-5xl font-bold text-yellow-400 mb-2">95%</div>
+                    <p class="text-white">Success Rate</p>
+                </div>
+                <div class="text-center">
+                    <div class="text-5xl font-bold text-yellow-400 mb-2">15</div>
+                    <p class="text-white">Years Experience</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="py-20 bg-gray-50">
+        <div class="container mx-auto px-6 text-center">
+            <h2 class="text-4xl font-bold text-gray-900 mb-6">Ready to Write Your Success Story?</h2>
+            <p class="text-xl text-gray-600 mb-8 max-w-3xl mx-auto">
+                Join the hundreds of companies that have achieved breakthrough results with our expert AI consulting services.
+            </p>
+            <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                <button class="px-8 py-4 gradient-brand text-white rounded-lg font-bold text-lg hover:opacity-90 transition-all hover-lift shadow-elevation-3">
+                    Schedule Free Strategy Session
+                </button>
+                <button class="px-8 py-4 border-2 border-gray-300 text-gray-700 rounded-lg font-bold text-lg hover:bg-gray-50 transition-all">
+                    Download Case Studies PDF
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <script>
+        // Industry filter functionality
+        document.querySelectorAll('[data-industry]').forEach(filter => {
+            filter.addEventListener('click', function() {
+                // Remove active class from all filters
+                document.querySelectorAll('[data-industry]').forEach(f => {
+                    f.classList.remove('filter-active');
+                    f.classList.add('bg-gray-100', 'text-gray-700');
+                });
+
+                // Add active class to clicked filter
+                this.classList.add('filter-active');
+                this.classList.remove('bg-gray-100', 'text-gray-700');
+
+                const industry = this.dataset.industry;
+                const cards = document.querySelectorAll('.case-study-card');
+
+                cards.forEach(card => {
+                    if (industry === 'all' || card.dataset.industry === industry) {
+                        card.style.display = 'block';
+                    } else {
+                        card.style.display = 'none';
+                    }
+                });
+            });
+        });
+    </script>
+</body>
+</html>
