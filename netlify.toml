@@ -1,11 +1,12 @@
 [build]
   publish = ".next"
-  command = "npm run build"
+  command = "npm run build --legacy-peer-deps"
 
 [build.environment]
   NEXT_PUBLIC_SITE_URL = "https://your-netlify-site.netlify.app"
   NEXTAUTH_URL = "https://your-netlify-site.netlify.app"
   NEXTAUTH_SECRET = "your-production-secret-key-here"
+  NODE_OPTIONS = "--max-old-space-size=4096"
 
 [[redirects]]
   from = "/api/*"
